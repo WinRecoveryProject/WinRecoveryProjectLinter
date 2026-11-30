@@ -65,7 +65,7 @@ test('bundled executable produces real doctor, finding, clean and incomplete rep
   const findings = await readReport('scan', options);
   assert.equal(findings.status, 'FINDINGS');
   assert.equal(findings.exitCode, 1);
-  assert.equal(findings.version, '0.1.6');
+  assert.equal(findings.version, '0.1.7');
   assert.ok(findings.findings.some(item => item.file === 'bad.json' && item.line === 1 && item.column > 0));
   assert.equal(diagnosticPath(root, findings.findings[0].file), file);
   await fs.writeFile(file, '{}\n');

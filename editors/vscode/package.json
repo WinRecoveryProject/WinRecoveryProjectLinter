@@ -2,7 +2,7 @@
   "name": "winrecoveryproject-linter",
   "displayName": "WinRecoveryProjectLinter",
   "publisher": "Zilvereyes",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Local source linting with findings in Problems and explicit coverage for unavailable checks.",
   "license": "MIT",
   "icon": "icon.png",
