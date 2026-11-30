@@ -1,6 +1,6 @@
 # WinRecoveryProjectLinter
 
-Version 0.1.6. An independent MIT local CLI and Codex plugin by Zilvereyes.
+Version 0.1.7. An independent MIT local CLI and Codex plugin by Zilvereyes.
 Scan selected source types without running project scripts or changing source.
 Paid service budget: **0 kr**. No cloud account, API key, telemetry or model API.
 
@@ -218,9 +218,16 @@ extracts that ZIP to a new directory, proves missing library failures, explicitl
 bootstraps its locked dependencies and then scans Lua/HTML/CSS fixtures. It never
 copies locks around a broken artifact or borrows the original node_modules.
 To prove a specific built ZIP, run
-`node scripts/verify-fresh-runtime.mjs outputs/winrecoveryproject-linter-0.1.6.zip`.
+`node scripts/verify-fresh-runtime.mjs outputs/winrecoveryproject-linter-0.1.7.zip`.
 Unavailable external tools are explicitly skipped by the portable test suite;
 check the actual test receipt before claiming coverage for a machine.
+
+The Claude Code plugin is built from the same source with
+`python -I -B editors/claude/package.py --out <destination>.zip`. It ships the
+engine with the CLI at `scripts/wrp-lint.mjs` (the Claude plugin script
+directory), the sources, adapters, configuration, licenses and skills, plus the
+Claude-only manifest, command and README in `editors/claude/overlay/`. Its
+version always equals `package.json`, and the ZIP is deterministic and stored.
 
 No MegaLinter implementation was copied. Its public catalog/descriptors and
 upstream language documentation informed adapter selection. See

@@ -1,6 +1,6 @@
 # WinRecoveryProjectLinter for Visual Studio Code
 
-Run the same WinRecoveryProjectLinter 0.1.6 engine from VS Code. The VSIX bundles the engine independently of Codex.
+Run the same WinRecoveryProjectLinter 0.1.7 engine from VS Code. The VSIX bundles the engine independently of Codex.
 
 1. Use desktop VS Code 1.90 or later and Node.js 24 or later. If VS Code cannot find Node through its host PATH, set `wrpLinter.nodePath` in User Settings to an absolute Node executable outside the project.
 2. Open a trusted local workspace.
@@ -21,6 +21,6 @@ Scan and Check Availability are manual and read-only. Both use local tools and a
 From the repository root, run the following command with an existing copy of Microsoft's `@vscode/vsce` 3.7.1. The packager uses the repository's native whitelist to stage the checked core files, verifies the official VSIX output and normalizes ZIP member order and timestamps.
 
 ```text
-python -I -B editors/vscode/package-vsix.py --vsce "<path to @vscode/vsce/vsce>" --out "<destination>/winrecoveryproject-linter-0.1.6.vsix"
+python -I -B editors/vscode/package-vsix.py --vsce "<path to @vscode/vsce/vsce>" --out "<destination>/winrecoveryproject-linter-0.1.7.vsix"
 node --test editors/vscode/runner.test.cjs
 ```
